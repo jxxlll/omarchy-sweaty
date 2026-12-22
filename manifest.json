@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "jul.sweaty",
+  "name": "Sweaty",
+  "version": "1.0.0",
+  "author": "jul",
+  "license": "MIT",
+  "description": "30-minute full body workout reminder and live movement tracker",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Sweaty",
+    "description": "Workout timer, muscle stats, and quick set completion.",
+    "category": "Health",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
